@@ -1,3 +1,4 @@
+import "./styles.css";
 import { supabase as db, usernameToAuthEmail } from "./lib/supabase.js";
 import { mountLoveScene } from "./scene.js";
 
